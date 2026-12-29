@@ -1,58 +1,138 @@
 <svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="background" x1="90" y1="20" x2="1110" y2="300" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#0B1220"/>
-      <stop offset="1" stop-color="#111827"/>
+    <clipPath id="h2-clip"><rect width="1200" height="320" rx="18"/></clipPath>
+    <clipPath id="h2-fb-clip"><rect width="468" height="66" rx="2"/></clipPath>
+    <radialGradient id="h2-bg-orb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.52"/>
+      <stop offset="50%" stop-color="#0EA5E9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0A0E14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="h2-sh-a" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="1"/>
+      <stop offset="42%" stop-color="#A855F7" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#0B111A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="h2-sh-b" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="1"/>
+      <stop offset="48%" stop-color="#0EA5E9" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0B111A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="h2-sh-c" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="1"/>
+      <stop offset="50%" stop-color="#34D399" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#0B111A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="h2-sh-band" x1="0" y1="0" x2="468" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.65"/>
+      <stop offset="25%" stop-color="#2DD4BF" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.90"/>
+      <stop offset="75%" stop-color="#EC4899" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0.65"/>
     </linearGradient>
-    <linearGradient id="accent" x1="222" y1="140" x2="640" y2="180" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#2DD4BF"/>
-      <stop offset="0.52" stop-color="#60A5FA"/>
-      <stop offset="1" stop-color="#A78BFA"/>
-    </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" stroke="#94A3B8" stroke-opacity=".08"/>
+    <pattern id="h2-tile-grid" width="24" height="24" patternUnits="userSpaceOnUse" shape-rendering="crispEdges">
+      <path d="M0 0h24v24h-24Z M0 0v5h5v-5Z M6 0v5h5v-5Z M12 0v5h5v-5Z M18 0v5h5v-5Z M0 6v5h5v-5Z M6 6v5h5v-5Z M12 6v5h5v-5Z M18 6v5h5v-5Z M0 12v5h5v-5Z M6 12v5h5v-5Z M12 12v5h5v-5Z M18 12v5h5v-5Z M0 18v5h5v-5Z M6 18v5h5v-5Z M12 18v5h5v-5Z M18 18v5h5v-5Z" fill="#080E16" fill-rule="evenodd"/>
+      <rect x="6" y="0" width="5" height="5" fill="#080E16" fill-opacity="0.21"/><rect x="12" y="0" width="5" height="5" fill="#080E16" fill-opacity="0.05"/><rect x="18" y="0" width="5" height="5" fill="#080E16" fill-opacity="0.27"/><rect x="0" y="6" width="5" height="5" fill="#080E16" fill-opacity="0.32"/><rect x="6" y="6" width="5" height="5" fill="#080E16" fill-opacity="0.11"/><rect x="12" y="6" width="5" height="5" fill="#080E16" fill-opacity="0.37"/><rect x="18" y="6" width="5" height="5" fill="#080E16" fill-opacity="0.16"/><rect x="0" y="12" width="5" height="5" fill="#080E16" fill-opacity="0.08"/><rect x="6" y="12" width="5" height="5" fill="#080E16" fill-opacity="0.29"/><rect x="12" y="12" width="5" height="5" fill="#080E16" fill-opacity="0.03"/><rect x="18" y="12" width="5" height="5" fill="#080E16" fill-opacity="0.24"/><rect x="0" y="18" width="5" height="5" fill="#080E16" fill-opacity="0.40"/><rect x="6" y="18" width="5" height="5" fill="#080E16" fill-opacity="0.19"/><rect x="12" y="18" width="5" height="5" fill="#080E16" fill-opacity="0.35"/><rect x="18" y="18" width="5" height="5" fill="#080E16" fill-opacity="0.13"/>
     </pattern>
-    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="35"/>
-    </filter>
+    <pattern id="h2-bg-grid" width="40" height="40" patternUnits="userSpaceOnUse" shape-rendering="crispEdges">
+      <path d="M0 0h40v40h-40Z M0 0v8h8v-8Z M10 0v8h8v-8Z M20 0v8h8v-8Z M30 0v8h8v-8Z M0 10v8h8v-8Z M10 10v8h8v-8Z M20 10v8h8v-8Z M30 10v8h8v-8Z M0 20v8h8v-8Z M10 20v8h8v-8Z M20 20v8h8v-8Z M30 20v8h8v-8Z M0 30v8h8v-8Z M10 30v8h8v-8Z M20 30v8h8v-8Z M30 30v8h8v-8Z" fill="#0A0E14" fill-rule="evenodd"/>
+      <rect x="10" y="0" width="8" height="8" fill="#0A0E14" fill-opacity="0.28"/><rect x="20" y="0" width="8" height="8" fill="#0A0E14" fill-opacity="0.07"/><rect x="30" y="0" width="8" height="8" fill="#0A0E14" fill-opacity="0.35"/><rect x="0" y="10" width="8" height="8" fill="#0A0E14" fill-opacity="0.42"/><rect x="10" y="10" width="8" height="8" fill="#0A0E14" fill-opacity="0.14"/><rect x="20" y="10" width="8" height="8" fill="#0A0E14" fill-opacity="0.49"/><rect x="30" y="10" width="8" height="8" fill="#0A0E14" fill-opacity="0.21"/><rect x="0" y="20" width="8" height="8" fill="#0A0E14" fill-opacity="0.10"/><rect x="10" y="20" width="8" height="8" fill="#0A0E14" fill-opacity="0.38"/><rect x="20" y="20" width="8" height="8" fill="#0A0E14" fill-opacity="0.03"/><rect x="30" y="20" width="8" height="8" fill="#0A0E14" fill-opacity="0.31"/><rect x="0" y="30" width="8" height="8" fill="#0A0E14" fill-opacity="0.52"/><rect x="10" y="30" width="8" height="8" fill="#0A0E14" fill-opacity="0.24"/><rect x="20" y="30" width="8" height="8" fill="#0A0E14" fill-opacity="0.45"/><rect x="30" y="30" width="8" height="8" fill="#0A0E14" fill-opacity="0.17"/>
+    </pattern>
+    <style>
+      @keyframes h2-bg-drift { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(-90px, 32px); } }
+      @keyframes h2-pan { from { transform: translateX(0px); } to { transform: translateX(-468px); } }
+      @keyframes h2-orb-a { 0% { transform: translate(0px, 0px); } 25% { transform: translate(150px, -18px); } 50% { transform: translate(260px, 14px); } 75% { transform: translate(110px, 22px); } 100% { transform: translate(0px, 0px); } }
+      @keyframes h2-orb-b { 0% { transform: translate(0px, 0px); } 33% { transform: translate(-180px, 20px); } 66% { transform: translate(-290px, -16px); } 100% { transform: translate(0px, 0px); } }
+      @keyframes h2-orb-c { 0% { transform: translate(0px, 0px); } 50% { transform: translate(210px, -22px); } 100% { transform: translate(0px, 0px); } }
+      @keyframes h2-bar { 0%, 100% { opacity: 0.25; } 40% { opacity: 1; } }
+      @keyframes h2-blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .h2-bg-o { animation: h2-bg-drift 7.5s ease-in-out infinite; }
+      .h2-pan { animation: h2-pan 3.8s linear infinite; }
+      .h2-oa { animation: h2-orb-a 5.4s ease-in-out infinite; }
+      .h2-ob { animation: h2-orb-b 4.6s ease-in-out infinite; }
+      .h2-oc { animation: h2-orb-c 6.2s ease-in-out infinite; }
+      .h2-cur { animation: h2-blink 1.0s steps(1, end) infinite; }
+      .h2-b0 { animation: h2-bar 1.4s ease-in-out 0.00s infinite; }
+      .h2-b1 { animation: h2-bar 1.4s ease-in-out 0.14s infinite; }
+      .h2-b2 { animation: h2-bar 1.4s ease-in-out 0.28s infinite; }
+      .h2-b3 { animation: h2-bar 1.4s ease-in-out 0.42s infinite; }
+      .h2-b4 { animation: h2-bar 1.4s ease-in-out 0.56s infinite; }
+      .h2-b5 { animation: h2-bar 1.4s ease-in-out 0.70s infinite; }
+    </style>
   </defs>
 
-  <rect width="1200" height="320" rx="24" fill="url(#background)"/>
-  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
-  <circle cx="1040" cy="34" r="150" fill="#2DD4BF" fill-opacity=".14" filter="url(#glow)"/>
-  <circle cx="1110" cy="286" r="170" fill="#8B5CF6" fill-opacity=".16" filter="url(#glow)"/>
+  <g clip-path="url(#h2-clip)">
+    <rect width="1200" height="320" fill="#0A0E14"/>
+    <!-- Subtle 120Hz pixelated background pulse -->
+    <ellipse class="h2-bg-o" cx="980" cy="175" rx="340" ry="200" fill="url(#h2-bg-orb)"/>
+    <rect width="1200" height="320" fill="url(#h2-bg-grid)"/>
 
-  <g opacity=".85">
-    <path d="M88 92L50 130L88 168" stroke="#2DD4BF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M128 92L166 130L128 168" stroke="#60A5FA" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M119 70L96 190" stroke="#A78BFA" stroke-width="7" stroke-linecap="round"/>
-  </g>
+    <!-- Header bar -->
+    <rect width="1200" height="38" fill="#121822"/>
+    <line x1="0" y1="38" x2="1200" y2="38" stroke="#243042"/>
+    <g shape-rendering="crispEdges">
+      <rect x="20" y="14" width="10" height="10" fill="#FF5F56"/>
+      <rect x="38" y="14" width="10" height="10" fill="#FFBD2E"/>
+      <rect x="56" y="14" width="10" height="10" fill="#27C93F"/>
+    </g>
+    <text x="84" y="23" fill="#8B949E" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="12">ttyS0 :: guangyiding@opd2515 — arm64e / xnu-27.3</text>
+    <g transform="translate(966, 10)">
+      <rect width="210" height="18" rx="3" fill="#0D2620" stroke="#10B981" stroke-opacity="0.5"/>
+      <text x="105" y="13" text-anchor="middle" fill="#34D399" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700">ADRENO 829 · 120Hz FB</text>
+    </g>
 
-  <text x="220" y="114" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="54" font-weight="700" letter-spacing="-1">
-    XiaoDingSiRen
-  </text>
-  <text x="222" y="160" fill="url(#accent)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="700" letter-spacing="4">
-    DEVELOPER → BUILDER
-  </text>
-  <text x="222" y="209" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="400">
-    Systems &amp; kernel bring-up · Apple &amp; Android · AI tools
-  </text>
+    <!-- Left Identity -->
+    <g transform="translate(54, 88)">
+      <text x="0" y="0" fill="#34D399" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="13" font-weight="700">$ whoami</text>
+      <text x="0" y="54" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif" font-size="54" font-weight="700" letter-spacing="-1.6">XiaoDingSiRen</text>
+      <text x="2" y="88" fill="#38BDF8" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="15" font-weight="600">Developer → Builder · NoLimit35</text>
+      <text x="2" y="122" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16">Systems &amp; kernel bring-up · Apple &amp; Android · AI tools</text>
 
-  <g transform="translate(222 246)">
-    <rect width="120" height="32" rx="16" fill="#2DD4BF" fill-opacity=".12" stroke="#2DD4BF" stroke-opacity=".45"/>
-    <circle cx="19" cy="16" r="5" fill="#2DD4BF"/>
-    <text x="33" y="21" fill="#CCFBF1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="600">NoLimit35</text>
-  </g>
+      <g transform="translate(0, 148)">
+        <rect width="246" height="28" rx="4" fill="#101720" stroke="#263344"/>
+        <g transform="translate(10, 9)" shape-rendering="crispEdges">
+          <rect class="h2-b0" x="0" y="0" width="8" height="10" fill="#34D399"/>
+          <rect class="h2-b1" x="11" y="0" width="8" height="10" fill="#34D399"/>
+          <rect class="h2-b2" x="22" y="0" width="8" height="10" fill="#2DD4BF"/>
+          <rect class="h2-b3" x="33" y="0" width="8" height="10" fill="#38BDF8"/>
+          <rect class="h2-b4" x="44" y="0" width="8" height="10" fill="#818CF8"/>
+          <rect class="h2-b5" x="55" y="0" width="8" height="10" fill="#C084FC"/>
+        </g>
+        <text x="82" y="18.5" fill="#CBD5E1" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11.5">smmu_err=0 · <tspan fill="#34D399" font-weight="700">120Hz OK</tspan></text>
+      </g>
+    </g>
 
-  <g transform="translate(354 246)">
-    <rect width="194" height="32" rx="16" fill="#60A5FA" fill-opacity=".12" stroke="#60A5FA" stroke-opacity=".45"/>
-    <circle cx="19" cy="16" r="5" fill="#60A5FA"/>
-    <text x="33" y="21" fill="#DBEAFE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="600">ARM64 · XNU · Metal</text>
-  </g>
+    <!-- Right 120Hz Pixel-Shader GPU Framebuffer + Console -->
+    <g transform="translate(646, 54)">
+      <rect width="496" height="94" rx="6" fill="#0B111A" stroke="#2B3B52"/>
+      <text x="14" y="17" fill="#64748B" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="10" font-weight="600" letter-spacing="1">FRAGMENT SHADER :: PLASMA_BAYER.MSL</text>
+      <text x="482" y="17" text-anchor="end" fill="#2DD4BF" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="10" font-weight="700">VSYNC · 120 FPS</text>
 
-  <g transform="translate(560 246)">
-    <rect width="146" height="32" rx="16" fill="#A78BFA" fill-opacity=".12" stroke="#A78BFA" stroke-opacity=".45"/>
-    <circle cx="19" cy="16" r="5" fill="#A78BFA"/>
-    <text x="33" y="21" fill="#EDE9FE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="600">AI &amp; DevTools</text>
+      <!-- 468x66 Live 120Hz GPU Shader Canvas quantized by 6x6 Bayer pixel matrix -->
+      <g transform="translate(14, 23)" clip-path="url(#h2-fb-clip)">
+        <rect width="468" height="66" fill="#081320"/>
+        <g class="h2-pan" opacity="0.65">
+          <rect x="0" y="0" width="468" height="66" fill="url(#h2-sh-band)"/>
+          <rect x="468" y="0" width="468" height="66" fill="url(#h2-sh-band)"/>
+        </g>
+        <ellipse class="h2-oa" cx="90" cy="36" rx="135" ry="48" fill="url(#h2-sh-a)"/>
+        <ellipse class="h2-ob" cx="390" cy="30" rx="145" ry="50" fill="url(#h2-sh-b)"/>
+        <ellipse class="h2-oc" cx="140" cy="48" rx="125" ry="44" fill="url(#h2-sh-c)"/>
+        <!-- Fixed 6x6 Pixel + Bayer Stencil Overlay -->
+        <rect width="468" height="66" fill="url(#h2-tile-grid)"/>
+      </g>
+
+      <rect y="102" width="496" height="146" rx="6" fill="#0A0F17" fill-opacity="0.90" stroke="#233044"/>
+      <g transform="translate(16, 124)" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12.5">
+        <text x="0" y="0" fill="#34D399" font-weight="700">$ <tspan fill="#E2E8F0">sysctl kern.builder</tspan></text>
+        <text x="0" y="24" fill="#7DD3FC">focus</text><text x="84" y="24" fill="#64748B">:</text><text x="98" y="24" fill="#E2E8F0">XNU · Metal · Apple &amp; Android · AI</text>
+        <text x="0" y="47" fill="#7DD3FC">flagship</text><text x="84" y="47" fill="#64748B">:</text><text x="98" y="47" fill="#FBBF24">OPPO-Pad-Mini-macOS (27.3)</text>
+        <text x="0" y="70" fill="#7DD3FC">langs</text><text x="84" y="70" fill="#64748B">:</text><text x="98" y="70" fill="#E2E8F0">C++ · Swift · Kotlin · Python · Java</text>
+        <text x="0" y="93" fill="#7DD3FC">motto</text><text x="84" y="93" fill="#64748B">:</text><text x="98" y="93" fill="#C4B5FD">"Build useful things. Ship them."</text>
+        <text x="0" y="116" fill="#34D399" font-weight="700">[READY] <tspan fill="#8B949E">awaiting next commit</tspan></text>
+        <rect class="h2-cur" x="218" y="105" width="8" height="13" fill="#34D399" shape-rendering="crispEdges"/>
+      </g>
+    </g>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="17.25" stroke="#2D3C50" stroke-width="1.5"/>
   </g>
 </svg>
